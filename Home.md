@@ -324,7 +324,7 @@ cat PvH_agat_stats.txt
 * **Protein `compleasm` summary path:** `/lustre/isaac24/proj/UTK0505/abhatt18/module3/test3/final_project_pvit/analysis/05_annotation_qc/PvH_helixer_proteins.COMPLEASM/summary.txt`
 * **AGAT annotation statistics path:** `/lustre/isaac24/proj/UTK0505/abhatt18/module3/test3/final_project_pvit/analysis/05_annotation_qc/PvH_agat_stats.txt`
 
-#### Nucleotide vs. Protein Completeness Comparison (`compleasm` — `stramenopiles_odb12`, $N = 697$)
+#### Nucleotide vs. Protein Completeness Comparison (`compleasm` - `stramenopiles_odb12`, $N = 697$)
 
 | `compleasm` Category | Nucleotide Mode (`PvH.asm.bp.p_ctg.fa`) | Protein Mode (`PvH_helixer_proteins.faa`) | Difference (Protein − Nucleotide) |
 | --- | --- | --- | --- |
