@@ -13,7 +13,8 @@ Repository URL: https://github.com/Anugya-Bhattarai/EPP622-2026-GenomeAssemblyAn
   > Zhou, L., Cui, S., Zhang, H., Kong, F., Wang, Q., Wang, Z., Zhou, Y., Li, S., Du, F., Huang, X., & Liu, Y. (2026). Complete genomes of grapevine downy mildew reveal effector cluster evolution driven by complex structural variations. *Horticulture Research*, 13(6), uhag073. https://doi.org/10.1093/hr/uhag073
 * **Data Accessions:**
   * **PacBio Sequel II HiFi Long-Read Run ID:** `SRR30183081`
-  * **Parent BioProject & Companion Hi-C Run ID:** Linked under NCBI SRA accession [`SRR30183081`](https://www.ncbi.nlm.nih.gov/sra/SRR30183081)
+  * **BioProject:** `PRJNA1145503`
+* **Hi-C data:** No Hi-C reads are publicly available for isolate PvH under this BioProject/SRA as of Nov 2026, so the assembly uses HiFi reads only.(https://www.ncbi.nlm.nih.gov/sra/SRR30183081)
 * **Published Reference Genome Metrics (Zhou et al., 2026 — PvH):**
   * **Ploidy:** Diploid ($2n = 2x = 34$)
   * **Haploid Genome Size:** `115.3 Mb`
