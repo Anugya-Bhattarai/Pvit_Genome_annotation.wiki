@@ -201,7 +201,7 @@ cat PvH.asm.bp.p_ctg.COMPLEASM/summary.txt
 
 #### Reference vs. De Novo Assembly Comparison
 
-| Metric | Published Reference (Zhou et al., 2026 — PvH) | Our Assembly (`PvH.asm.bp.p_ctg.fa`) |
+| Metric | Published Reference (Zhou et al., 2026: PvH) | My Assembly (`PvH.asm.bp.p_ctg.fa`) |
 | --- | --- | --- |
 | **Ploidy & Karyotype** | Heterothallic diploid ($2n = 2x = 34$; 17 chromosomes) | Diploid (`hifiasm --n-hap 2`, primary contigs) |
 | **Total Assembly Size** | `115.3 Mb` | `140.38 Mb` (`140,382,909 bp`; `0.000%` gaps) |
