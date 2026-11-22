@@ -34,6 +34,18 @@ mkdir -p final_project_pvit/{raw_data,analysis}
 cd final_project_pvit
 
 # Download PacBio HiFi long reads (SRR30183081) into raw_data/
+# 1. Go to your raw_data folder
+cd /lustre/isaac24/proj/UTK0505/abhatt18/module3/test3/final_project_pvit/raw_data
+
+# 2. Load NCBI's download tool
+module load sra-tools
+
+# 3. Download and unpack the PvH HiFi reads 
+fasterq-dump --threads 8 SRR30183081
+
+# 4. Compress the FASTQ file so it's ready for the next step
+pigz -p 8 SRR30183081.fastq || gzip SRR30183081.fastq
+
 # Stored as: /lustre/isaac24/proj/UTK0505/abhatt18/module3/test3/final_project_pvit/raw_data/SRR30183081.fastq.gz
 ```
 
