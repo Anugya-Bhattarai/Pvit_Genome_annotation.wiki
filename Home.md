@@ -215,6 +215,7 @@ cat PvH.asm.bp.p_ctg.COMPLEASM/summary.txt
 | **Nucleotide `compleasm` (`S + D`)** | Chromosome-scale reference | `99.86%` (`696 / 697`; `S: 98.71%`, `D: 1.15%`, `F: 0.00%`, `M: 0.14%`) |
 | **Protein-Coding Genes** | `14,472` | `33,397` (*ab initio* Helixer, unmasked) |
 
+Because no public Hi-C data were available, hifiasm was run in HiFi-only mode. As a result, the primary assembly is not phased into haplotypes and is not scaffolded to chromosome scale. 
 ## Step 4: Structural Genome Annotation (Helixer)
 
 In `final_project_pvit/analysis`:
